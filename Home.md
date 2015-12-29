@@ -9,3 +9,5 @@ TOC
 
 
 Add a link to http://www.google.com
+
+And a link to [www.google.com](http://www.google.com){:target="_blank"} in another window
