@@ -13,3 +13,5 @@ Add a link to http://www.google.com
 And a link to [www.google.com](http://www.google.com){:target="_blank"} in another window
 
 And a HTML flavor <a href="http://www.google.com" target="_blank">www.google.com</a>.
+
+And a HTML flavor with escape <a href="http://www.google.com" target="\_blank">www.google.com</a>.
